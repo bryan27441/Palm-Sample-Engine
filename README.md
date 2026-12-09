@@ -1,7 +1,5 @@
 # 🌴 PALM SAMPLING ENGINE
 
-**Free Audio & Video Sampler — By B.A.**
-
 I helped create this plugin with the assistance of artificial intelligence because I'm tired of seeing music plugins cost an absolute fortune, sometimes for relatively simple features. In my opinion, some of them just aren't worth the asking price.
 
 I didn't want to spend €130 on a sampling plugin. So I thought, why not create a free alternative with the features I actually need when making music?
@@ -67,6 +65,6 @@ Enjoy making music, take care of yourself and your loved ones.
 
 If you're reading this before Christmas, Merry Christmas! And wishing you all a happy 2027, filled with good music, creativity, love, and success.
 
-**Made for producers, by a producer.**
+**Made for producers, by a producer (NAH I LIED THAT'S AI WHO THE HELL I THINK I AM).**
 
-— B.A.
+B.A
