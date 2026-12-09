@@ -43,7 +43,7 @@ The plugin is still in beta, so don't expect everything to be perfect. I'll cont
 
 ## Why free?
 
-As I'm writing this, Christmas is just around the corner. Not everyone can afford to spend €130 on a plugin, especially when there are more important things to pay for.
+As I'm writing this (i ain't wrinting), Christmas is just around the corner. Not everyone can afford to spend €130 on a plugin, especially when there are more important things to pay for.
 
 I'm not saying developers don't deserve to be paid for their work. I just think music production tools have become ridiculously expensive.
 
