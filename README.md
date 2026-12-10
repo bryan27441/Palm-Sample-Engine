@@ -30,8 +30,7 @@ The goal isn't to revolutionize sampling. It's simply to provide a useful tool w
 [Download the latest installers](https://bryan27441.github.io/Palm-Sample-Engine/)
 
 - Windows 64-bit — VST3
-- macOS Apple Silicon — VST3 / AU
-- macOS Intel — VST3 / AU
+- macOS x86-64 — VST3 / AU
 
 ## Development and testing
 
